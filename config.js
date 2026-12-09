@@ -8,6 +8,6 @@
 // ============================================================
 
 window.SHINLLUS_CONFIG = {
-  SUPABASE_URL: "https://wqafqacniarqakwbbahl.supabase.co/rest/v1/",
+  SUPABASE_URL: "https://wqafqacniarqakwbbahl.supabase.co",
   SUPABASE_ANON_KEY: "sb_publishable_mERZPamNxiPITVy1EnUHyw_-FzZIJQG"
 };
